@@ -1,0 +1,5 @@
+# Daily Cat Fact - 2026-12-31
+
+> Unlike other cats, lions have a tuft of hair at the end of their tails.
+
+Generated automatically using the [Cat Facts API](https://catfact.ninja)
